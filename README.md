@@ -47,8 +47,12 @@ npm install
 npm run dev
 
 ## Screenshots
+<img width="1359" height="648" alt="Screenshot 2026-07-14 195625" src="https://github.com/user-attachments/assets/a5fc9a6d-fdbb-4bd9-9a1b-444a71914cde" />
 
-(Add screenshots here)
+
+<img width="1365" height="630" alt="Screenshot 2026-07-14 195642" src="https://github.com/user-attachments/assets/3ec35d61-4b44-42f7-a451-6c14d77b0a16" />
+
+<img width="1356" height="626" alt="image" src="https://github.com/user-attachments/assets/8f51a803-7791-43a6-be9c-e50f76be634f" />
 
 ## Future Improvements
 
